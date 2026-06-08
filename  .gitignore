@@ -1,0 +1,6 @@
+echo "venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+passengers_full.csv
+simulation_results.csv" | Out-File -Encoding utf8 .gitignore

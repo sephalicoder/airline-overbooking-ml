@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+passengers_full.csv
+simulation_results.csv
